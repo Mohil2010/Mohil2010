@@ -8,6 +8,7 @@
 
 <br/><br/>
 
+<!-- Live Developer Coding Illustration -->
 <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="450px" alt="Coding Boy Animation" />
 
 ---
@@ -32,20 +33,6 @@
 
 ---
 
-### 🚀 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/Mohil2010">
-    <img src="https://img.shields.io/badge/GitHub-Explore_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-- 📱 **Attendance App** — Attendance management project.
-- 💬 **MOHIL Chat App** — Messaging app project.
-- 🌐 **Other Website** — Web development project.
-
----
-
 ### 📊 GitHub Statistics
 
 <p align="center">
@@ -53,17 +40,31 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohil2010&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
-### 🔥 Contribution Activity
+---
+
+### 🔥 Contribution Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Mohil2010&theme=tokyonight&hide_border=true" width="70%" />
 </p>
 
-### 📈 Contribution Graph
+---
+
+### 📈 Contribution Activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohil2010&theme=tokyo-night&hide_border=true" width="100%" />
 </p>
+
+---
+
+### 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Mohil2010&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
+</p>
+
+---
 
 ### 👀 Profile Visitors
 
@@ -73,11 +74,11 @@
 
 ---
 
-### 🌐 Connect With Me
+### 📬 Connect With Me
 
 <p align="center">
   <a href="mailto:mohilpatle10@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-mohilpatle10%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <br/><br/>
 
@@ -87,12 +88,7 @@
   <br/><br/>
 
   <a href="https://instagram.com/mr_mohil_.10._" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-Follow_Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <br/><br/>
-
-  <a href="https://github.com/Mohil2010">
-    <img src="https://img.shields.io/badge/GitHub-Mohil2010-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Instagram-%40mr__mohil_.10._-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
 
